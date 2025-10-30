@@ -1,0 +1,23 @@
+.ideapocket-tooltip {
+      position: absolute;
+      background: #222;
+      color: white;
+      border-radius: 8px;
+      padding: 6px;
+      font-size: 13px;
+      z-index: 9999;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .ideapocket-tooltip button {
+      background: #444;
+      border: none;
+      color: white;
+      padding: 4px 6px;
+      margin: 2px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .ideapocket-tooltip button:hover {
+      background: #666;
+    }
+    
